@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+
+# Project specific
+captcha.png
+captcha_*.png
+captcha_*.txt
+form.png
+seat.png
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
